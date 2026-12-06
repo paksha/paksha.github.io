@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#f4ecd8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&amp;display=swap" rel="stylesheet">
     <title>Akshay Patel</title>
     <style>
       :root {
@@ -22,8 +22,8 @@
         margin: 0;
         background: var(--paper);
         color: var(--ink);
-        font-family: "Roboto Mono", ui-monospace, monospace;
-        font-size: 1rem;
+        font-family: "Source Sans 3", "Avenir Next", system-ui, sans-serif;
+        font-size: 1.0625rem;
         line-height: 1.6;
       }
       main {
@@ -47,15 +47,40 @@
       }
       h1, h2, p { margin: 0; }
       h1, h2 {
+        font-weight: 600;
         letter-spacing: 0.055em;
         text-transform: uppercase;
       }
       h1 {
-        font-size: 1.375rem;
+        font-size: 1.625rem;
         line-height: 1.25;
         margin-block-end: 0.25rem;
       }
       h2 { font-size: 1rem; margin-block-end: 0.6rem; }
+      .rail > summary {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        list-style: none;
+        cursor: pointer;
+      }
+      .rail > summary::-webkit-details-marker { display: none; }
+      .rail > summary h2 { margin: 0; }
+      .rail[open] > summary { margin-block-end: 0.6rem; }
+      .rail > summary::after {
+        width: 0.4rem;
+        height: 0.4rem;
+        border-right: 1px solid currentColor;
+        border-bottom: 1px solid currentColor;
+        color: var(--muted-ink);
+        transform: rotate(-45deg);
+        content: "";
+      }
+      .rail[open] > summary::after { transform: rotate(45deg); }
+      .rail > summary:focus-visible {
+        outline: 1px solid var(--vermilion);
+        outline-offset: 3px;
+      }
       .about p { line-height: 1.4; }
       .about p + p { margin-block-start: 0.55rem; }
       a {
@@ -71,7 +96,7 @@
         align-items: center;
         gap: 0.1rem 0.65rem;
       }
-      .email, .date, .role, .team { color: var(--muted-ink); font-size: 0.875rem; }
+      .email, .date, .role, .team { color: var(--muted-ink); font-size: 0.9375rem; }
       .email { overflow-wrap: anywhere; }
       .links { display: flex; align-items: center; }
       .links a {
@@ -91,6 +116,7 @@
         column-gap: 1rem;
       }
       .entry + .entry { margin-block-start: 0.65rem; }
+      .entry strong { font-weight: 500; }
       .entry .role { grid-column: 1 / -1; }
       .company-link {
         color: inherit;
@@ -100,7 +126,7 @@
         color: var(--vermilion);
         text-decoration-color: currentColor;
       }
-      .date { white-space: nowrap; }
+      .date { font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
       @media (max-width: 32rem) {
         .entry { grid-template-columns: minmax(0, 1fr); }
       }
@@ -137,8 +163,8 @@
         <p>I enjoy learning about AI, psychology, and economics.</p>
       </section>
 
-      <section class="rail" aria-labelledby="experience">
-        <h2 id="experience">Experience</h2>
+      <details class="rail">
+        <summary><h2>Experience</h2></summary>
         <ul class="entries" role="list">
           <li class="entry">
             <p><strong><a class="company-link" href="https://microsoft.ai/" target="_blank" rel="noreferrer">Microsoft AI</a></strong> <span class="team">· Superintelligence</span></p>
@@ -195,10 +221,10 @@
             </p>
           </li>
         </ul>
-      </section>
+      </details>
 
-      <section class="rail" aria-labelledby="education">
-        <h2 id="education">Education</h2>
+      <details class="rail">
+        <summary><h2>Education</h2></summary>
         <ul class="entries" role="list">
           <li class="entry">
             <strong>University of Waterloo</strong>
@@ -215,7 +241,7 @@
             <p class="role">Dual Enrollment, Mathematics</p>
           </li>
         </ul>
-      </section>
+      </details>
     </main>
   </body>
 </html>
