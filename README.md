@@ -1,6 +1,6 @@
 # Akshay Patel — paksha.github.io
 
-My personal website, built with plain HTML and CSS. Blog and life updates live on [Substack](https://akshaypatxl.substack.com/).
+My personal website.
 
 ## Files
 
@@ -23,7 +23,3 @@ python3 -m http.server 8000
 ```
 
 Visit [localhost:8000](http://localhost:8000). Press `Ctrl+C` to stop the server.
-
-## GitHub Pages
-
-GitHub Pages can publish this site at [paksha.github.io](https://paksha.github.io/) from the root of the `main` branch. Once enabled, each push to `main` publishes an update.
