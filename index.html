@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Akshay Patel works on AI to advance products and research. Previously Member of Technical Staff at Microsoft AI and tech lead at Meta AI.">
+    <meta name="theme-color" content="#f4ecd8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+    <title>Akshay Patel</title>
+    <style>
+      :root {
+        --paper: #f4ecd8;
+        --ink: #2b2823;
+        --muted-ink: #6d6255;
+        --rail: #bdb2a1;
+        --vermilion: #a74435;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Roboto Mono", ui-monospace, monospace;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+      main {
+        max-width: 41rem;
+        margin-inline: auto;
+        padding: clamp(2rem, 6vw, 4rem) clamp(1rem, 4vw, 2rem);
+      }
+      .rail {
+        position: relative;
+        padding-inline-start: 1rem;
+        border-inline-start: 1px solid var(--rail);
+      }
+      .rail + .rail { margin-block-start: 1.5rem; }
+      .rail::before {
+        position: absolute;
+        inset-inline-start: 0;
+        inset-block-start: 0.75rem;
+        width: 0.5rem;
+        border-block-start: 1px solid var(--rail);
+        content: "";
+      }
+      h1, h2, p { margin: 0; }
+      h1, h2 {
+        letter-spacing: 0.055em;
+        text-transform: uppercase;
+      }
+      h1 {
+        font-size: 1.375rem;
+        line-height: 1.25;
+        margin-block-end: 0.25rem;
+      }
+      h2 { font-size: 1rem; margin-block-end: 0.6rem; }
+      .about p { line-height: 1.4; }
+      .about p + p { margin-block-start: 0.55rem; }
+      a {
+        color: var(--vermilion);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.18em;
+      }
+      a:hover { color: #82372d; }
+      a:focus-visible { outline: 1px solid var(--vermilion); outline-offset: 3px; }
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.1rem 0.65rem;
+      }
+      .email, .date, .role, .team { color: var(--muted-ink); font-size: 0.875rem; }
+      .email { overflow-wrap: anywhere; }
+      .links { display: flex; align-items: center; }
+      .links a {
+        display: grid;
+        place-items: center;
+        min-width: 1.9rem;
+        min-height: 1.9rem;
+        color: var(--muted-ink);
+      }
+      .links a:hover { color: var(--vermilion); }
+      .links svg { display: block; width: 1rem; height: 1rem; fill: currentColor; }
+      .entries { margin: 0; padding: 0; list-style: none; }
+      .entry {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: baseline;
+        column-gap: 1rem;
+      }
+      .entry + .entry { margin-block-start: 0.65rem; }
+      .entry .role { grid-column: 1 / -1; }
+      .company-link {
+        color: inherit;
+        text-decoration-color: var(--rail);
+      }
+      .company-link:hover, .company-link:focus-visible {
+        color: var(--vermilion);
+        text-decoration-color: currentColor;
+      }
+      .date { white-space: nowrap; }
+      @media (max-width: 32rem) {
+        .entry { grid-template-columns: minmax(0, 1fr); }
+      }
+      @media (pointer: coarse) {
+        .links a { min-width: 2.75rem; min-height: 2.75rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header class="rail">
+        <h1>Akshay Patel</h1>
+        <div class="contact">
+          <p class="email">akshay [dot] patel [at] uwaterloo.ca</p>
+          <nav class="links" aria-label="Social links">
+            <a href="https://github.com/paksha" aria-label="GitHub" title="GitHub" target="_blank" rel="noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.42-4.04-1.42-.55-1.4-1.33-1.77-1.33-1.77-1.09-.75.08-.74.08-.74 1.2.08 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49.99.11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.32.47-2.4 1.23-3.25-.12-.3-.53-1.54.12-3.21 0 0 1.01-.32 3.3 1.24a11.46 11.46 0 0 1 6 0c2.29-1.56 3.3-1.24 3.3-1.24.65 1.67.24 2.91.12 3.21.77.85 1.23 1.93 1.23 3.25 0 4.62-2.8 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/paksha/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.23 0Z"/></svg>
+            </a>
+            <a href="https://akshaypatxl.substack.com/" aria-label="Substack" title="Substack" target="_blank" rel="noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.46 0h21.08v2.94H1.46zM1.46 5.13h21.08v2.94H1.46zM1.46 10.26v13.51l10.55-5.81 10.53 5.81V10.26H1.46z"/></svg>
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <section class="rail about" aria-labelledby="about">
+        <h2 id="about">About</h2>
+        <p>I work on AI to advance products and research.</p>
+        <p>I was born in Gujarat, India. My family moved to southern Ontario, Canada, in 2006, two years before the 2008 financial crisis. My parents worked labour jobs to support us.</p>
+        <p>We eventually settled in St. Catharines, near Niagara Falls, where we ran a small convenience store. In high school, I worked as a cashier and a sales associate.</p>
+        <p>I enjoy learning about AI, psychology, and economics.</p>
+      </section>
+
+      <section class="rail" aria-labelledby="experience">
+        <h2 id="experience">Experience</h2>
+        <ul class="entries" role="list">
+          <li class="entry">
+            <p><strong><a class="company-link" href="https://microsoft.ai/" target="_blank" rel="noreferrer">Microsoft AI</a></strong> <span class="team">· Superintelligence</span></p>
+            <p class="date">
+              <time datetime="2024-09">09/2024</time> — <time datetime="2026-07">07/2026</time>
+            </p>
+          </li>
+          <li class="entry">
+            <p><strong><a class="company-link" href="https://ai.meta.com/" target="_blank" rel="noreferrer">Meta AI</a></strong> <span class="team">· Superintelligence (MSL)</span></p>
+            <p class="date">
+              <time datetime="2022-03">03/2022</time> — <time datetime="2024-09">09/2024</time>
+            </p>
+          </li>
+          <li class="entry">
+            <p><strong><a class="company-link" href="https://waabi.ai/" target="_blank" rel="noreferrer">Waabi AI</a></strong> <span class="team">· Simulation</span></p>
+            <p class="date">
+              <time datetime="2021-09">09/2021</time> — <time datetime="2021-12">12/2021</time>
+            </p>
+          </li>
+          <li class="entry">
+            <p><strong><a class="company-link" href="https://www.imc.com/us/" target="_blank" rel="noreferrer">IMC Trading</a></strong> <span class="team">· Trading</span></p>
+            <p class="date">
+              <time datetime="2021-06">06/2021</time> — <time datetime="2021-08">08/2021</time>
+            </p>
+          </li>
+          <li class="entry">
+            <p><strong><a class="company-link" href="https://deepmind.google/" target="_blank" rel="noreferrer">Google DeepMind</a></strong> <span class="team">· AI</span></p>
+            <p class="date">
+              <time datetime="2021-02">02/2021</time> — <time datetime="2021-06">06/2021</time>
+            </p>
+          </li>
+          <li class="entry">
+            <p><strong><a class="company-link" href="https://mila.quebec/en" target="_blank" rel="noreferrer">Mila AI</a></strong> <span class="team">· COVID-19 Sim</span></p>
+            <p class="date">
+              <time datetime="2020-06">06/2020</time> — <time datetime="2021-06">06/2021</time>
+            </p>
+          </li>
+          <li class="entry">
+            <p><strong><a class="company-link" href="https://aws.amazon.com/ec2/autoscaling/" target="_blank" rel="noreferrer">Amazon (AWS)</a></strong> <span class="team">· EC2 Auto Scaling</span></p>
+            <p class="date">
+              <time datetime="2020-05">05/2020</time> — <time datetime="2020-08">08/2020</time>
+            </p>
+          </li>
+          <li class="entry">
+            <p><strong><a class="company-link" href="https://www.intuit.com/company/" target="_blank" rel="noreferrer">Intuit</a></strong> <span class="team">· Fraud ML</span></p>
+            <p class="date">
+              <time datetime="2019-05">05/2019</time> — <time datetime="2019-08">08/2019</time>
+            </p>
+          </li>
+          <li class="entry">
+            <p><strong><a class="company-link" href="https://www.intuit.com/company/" target="_blank" rel="noreferrer">Intuit</a></strong> <span class="team">· TurboTax</span></p>
+            <p class="date">
+              <time datetime="2018-05">05/2018</time> — <time datetime="2018-08">08/2018</time>
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="rail" aria-labelledby="education">
+        <h2 id="education">Education</h2>
+        <ul class="entries" role="list">
+          <li class="entry">
+            <strong>University of Waterloo</strong>
+            <p class="date">
+              <time datetime="2017-09">09/2017</time> — <time datetime="2021-08">08/2021</time>
+            </p>
+            <p class="role">Bachelor of Computer Science, Distinction</p>
+          </li>
+          <li class="entry">
+            <strong>Brock University</strong>
+            <p class="date">
+              <time datetime="2017-01">01/2017</time> — <time datetime="2017-04">04/2017</time>
+            </p>
+            <p class="role">Dual Enrollment, Mathematics</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
